@@ -1,0 +1,14 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Leads with 16px pitch spacing -->
+  <line x1="12" y1="20" x2="12" y2="40" stroke="#94a3b8" stroke-width="2.5" />
+  <line x1="28" y1="20" x2="28" y2="40" stroke="#94a3b8" stroke-width="2.5" />
+  
+  <!-- Outer Body -->
+  <circle cx="20" cy="18" r="15" fill="#f59e0b" stroke="#b45309" stroke-width="2" />
+  
+  <!-- Inner Highlight -->
+  <circle cx="16" cy="14" r="5" fill="#fbbf24" opacity="0.6" />
+  
+  <!-- Marking Label -->
+  <text x="20" y="22" font-size="10" fill="#451a03" font-weight="bold" text-anchor="middle" font-family="monospace">104</text>
+</svg>

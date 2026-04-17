@@ -1,0 +1,11 @@
+<svg width="60" height="20" viewBox="-30 -10 60 20" xmlns="http://www.w3.org/2000/svg">
+  <!-- Leads -->
+  <line x1="-30" y1="0" x2="-20" y2="0" stroke="#777" stroke-width="3" />
+  <line x1="20" y1="0" x2="30" y2="0" stroke="#777" stroke-width="3" />
+  <!-- Body -->
+  <rect x="-20" y="-8" width="40" height="16" fill="#facc15" rx="4" stroke="#a16207" stroke-width="1" />
+  <!-- Example static color bands as fallback -->
+  <rect x="-10" y="-8" width="4" height="16" fill="#8b4513" />
+  <rect x="0" y="-8" width="4" height="16" fill="#000000" />
+  <rect x="10" y="-8" width="4" height="16" fill="#ff0000" />
+</svg>
